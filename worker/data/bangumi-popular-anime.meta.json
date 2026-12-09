@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "assetName": "dump-2026-12-01.210431Z.zip",
-  "sha256": "sha256:cd6ba0de0589d6362e48ac28dca825f929911abab59e65aeb610d333ed589483",
-  "sourceDate": "2026-12-01",
-  "generatedAt": "2026-12-01T21:04:32Z",
-  "entryCount": 31483,
-  "archiveLineCount": 719179
+  "assetName": "dump-2026-12-08.210335Z.zip",
+  "sha256": "sha256:14ab1b09d039aa5c5d2274c6ace8c94c4c6f51b210e76d8ae863c7a7cb5d5eb0",
+  "sourceDate": "2026-12-08",
+  "generatedAt": "2026-12-08T21:03:35Z",
+  "entryCount": 31609,
+  "archiveLineCount": 721005
 }
